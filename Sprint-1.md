@@ -6,22 +6,22 @@ https://webcourses.ucf.edu/courses/1314824/assignments/6133826
 
 ## Completing each part of sprint 1
 
-1. Vision Statement 
+- [ ] Vision Statement 
 
-2. User Stories 
+- [x] User Stories 
 
-3. Requirements 
+- [x] Requirements 
 
-4. Product Backlog 
+- [x] Product Backlog 
 
-5. Sprint Backlog
+- [x] Sprint Backlog
 
-6. Burndown Chart
+- [ ]Burndown Chart
 
-7. Design Documents 
+- [ ] Design Documents 
 
-8. Code  
+- [ ] Code  
 
-9. Tests 
+- [ ]Tests 
 
-10. Demonstration 
+- [ ]Demonstration 
