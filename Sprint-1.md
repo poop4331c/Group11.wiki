@@ -4,23 +4,23 @@ Group11-Sprint1 wiki
 
 ## Completing each part of sprint 1
 
-1. Vision Statement [7 points]
+- [ ] Vision Statement [7 points]
  
-2. User Stories [6 points ]
+- [ ] User Stories [6 points ]
 
-3. Requirements [6 point]
+- [ ] Requirements [6 point]
 
-4. Product Backlog [5 points] 
+- [ ] Product Backlog [5 points] 
 
-5. Sprint Backlog [5 points] 
+- [ ] Sprint Backlog [5 points] 
 
-6. Burndown Chart [2 points]
+- [ ] Burndown Chart [2 points]
 
-7. Design Documents [3 points]
+- [ ] Design Documents [3 points]
 
-8. Code [3 points] 
+- [ ] Code [3 points] 
 
-9. Tests [3 point]
+- [ ] Tests [3 point]
 
-10. Demonstration [10 point]
+- [ ] Demonstration [10 point]
 
