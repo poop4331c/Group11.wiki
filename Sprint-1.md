@@ -16,12 +16,12 @@ https://webcourses.ucf.edu/courses/1314824/assignments/6133826
 
 - [x] Sprint Backlog
 
-- [ ]Burndown Chart
+- [ ] Burndown Chart
 
 - [ ] Design Documents 
 
 - [ ] Code  
 
-- [ ]Tests 
+- [ ] Tests 
 
-- [ ]Demonstration 
+- [ ] Demonstration 
